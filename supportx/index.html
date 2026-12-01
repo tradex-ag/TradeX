@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SupportX · Open-Source-Support für Marktplatz-Händler</title>
-<meta name="description" content="SupportX ist ein selbst gehosteter Support-Posteingang für Marktplatz-Händler: Kundenmails und Marktplatz-Nachrichten an einem Ort, die Bestellung aus weclapp im Fall, KI-Entwürfe mit Prüfung. Open Source unter AGPLv3.">
+<meta name="description" content="SupportX ist ein selbst gehosteter Support-Posteingang für Marktplatz-Händler: Kundenmails und Marktplatz-Nachrichten an einem Ort, die Bestellung aus weclapp oder plentymarkets im Fall, KI-Entwürfe mit Prüfung. Open Source unter AGPLv3.">
 <style>
 @font-face{font-family:Geist;src:url(fonts/geist-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Geist;src:url(fonts/geist-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -211,7 +211,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
   <div class="wrap">
     <span class="mono eyebrow">Open Source · AGPLv3 · selbst gehostet</span>
     <h1>Ein Posteingang für alle Marktplätze. <span>Mit der Bestellung im Fall.</span></h1>
-    <p class="lead">SupportX sammelt Kundenmails und Marktplatz-Nachrichten an einem Ort, sucht die passende Bestellung in weclapp und schreibt einen Antwortentwurf, der nur belegte Fakten nennt. Ein Mensch prüft und sendet. Erstattungen gehen direkt im Marktplatz raus, die Gutschrift landet im ERP. Läuft auf Ihrem Server, sieht aus wie Ihre Marke, der Code liegt offen.</p>
+    <p class="lead">SupportX sammelt Kundenmails und Marktplatz-Nachrichten an einem Ort, sucht die passende Bestellung in weclapp oder plentymarkets und schreibt einen Antwortentwurf, der nur belegte Fakten nennt. Ein Mensch prüft und sendet. Erstattungen gehen direkt im Marktplatz raus, die Gutschrift landet im ERP. Läuft auf Ihrem Server, sieht aus wie Ihre Marke, der Code liegt offen.</p>
     <div class="ctas">
       <a class="btn btn-primary" href="https://github.com/tradex-ag/SupportX">Code auf GitHub</a>
       <a class="btn btn-line" href="https://tradexag.ch/termin/">Gehostete Version anfragen</a>
@@ -232,7 +232,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
     <ul>
       <li>Microsoft 365</li><li>Amazon</li><li>eBay</li><li>Kaufland</li><li>Shop Apotheke</li><li>DocMorris</li><li>Shopify</li><li>OTTO</li><li>Douglas</li><li>MediaMarkt/Saturn</li><li>Conrad</li><li>Decathlon</li>
     </ul>
-    <span class="mono">Auftragsdaten: weclapp</span>
+    <span class="mono">Auftragsdaten: weclapp · plentymarkets</span>
   </div>
 </div>
 
@@ -248,7 +248,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
       <div class="text">
         <span class="mono muted">Bestellung im Fall</span>
         <h3>Die Bestellung findet sich selbst.</h3>
-        <p>SupportX liest Bestellnummern aus der Nachricht und sucht sie nur lesend in weclapp. Positionen, Lieferungen, alle Pakete mit Trackinglink, Rechnungen und Retouren stehen direkt neben der Kundenfrage.</p>
+        <p>SupportX liest Bestellnummern aus der Nachricht und sucht sie nur lesend in weclapp oder plentymarkets. Positionen, Lieferungen, alle Pakete mit Trackinglink, Rechnungen und Retouren stehen direkt neben der Kundenfrage.</p>
         <ul>
           <li>Ergebnis immer sichtbar: eindeutig, unklar, nicht gefunden</li>
           <li>Paketstatus von DHL auf Klick, Gewichtsabgleich je Lieferung</li>
@@ -284,7 +284,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
 
     <div class="list" style="margin-top:56px">
       <div><h3>Fristen-Ampel</h3><p>Antwortfrist je Marktplatz, Amazon 24 Stunden. Was zuerst abläuft, steht oben.</p></div>
-      <div><h3>Textbausteine</h3><p>Platzhalter wie {Bestellnummer} oder {Trackinglink} füllt SupportX aus weclapp, ohne KI-Kosten.</p></div>
+      <div><h3>Textbausteine</h3><p>Platzhalter wie {Bestellnummer} oder {Trackinglink} füllt SupportX aus der Warenwirtschaft, ohne KI-Kosten.</p></div>
       <div><h3>Rechnung senden</h3><p>Holt das Rechnungs-PDF der Bestellung aus weclapp und hängt es an die Antwort.</p></div>
       <div><h3>Erstatten im Marktplatz</h3><p>Erstattung aus dem Fall direkt bei Amazon auslösen, je Artikel und Versand, nie mehr als bezahlt. Mit Bestätigung, nie automatisch.</p></div>
       <div><h3>Gutschrift im ERP</h3><p>Nach der Erstattung schlägt SupportX die Gutschrift je Rechnungsposition vor und legt sie in weclapp als Entwurf an. Die Erstattungsliste zeigt, was noch offen ist.</p></div>
@@ -344,7 +344,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
       <h2 style="margin:16px 0 20px">Die Demo startet mit einem Befehl.</h2>
       <p class="lead">Sie läuft mit erfundenen Daten und lokalen Stellvertretern für weclapp und Microsoft. Für den Betrieb gibt es ein Docker-Compose-Setup für einen Server mit automatischem HTTPS.</p>
       <ul class="checks">
-        <li>Ihr Microsoft-Tenant, Ihr weclapp, Ihr KI-Schlüssel, Ihr Server</li>
+        <li>Ihr Microsoft-Tenant, Ihr weclapp oder plentymarkets, Ihr KI-Schlüssel, Ihr Server</li>
         <li>Für Amazon und eBay eine eigene Entwickler-App (SP-API, eBay Developer Program)</li>
         <li>PostgreSQL, Node.js, TypeScript, React</li>
         <li>Ohne KI nutzbar: feste deutsche Vorlagen statt Claude</li>
@@ -380,7 +380,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
         <div class="price">0 € <small>selbst gehostet</small></div>
         <ul>
           <li>Alle Funktionen dieser Seite</li>
-          <li>Alle Kanäle und weclapp</li>
+          <li>Alle Kanäle, weclapp und plentymarkets</li>
           <li>Eigene Amazon- und eBay-App nötig (Entwicklerkonto)</li>
           <li>Eigenes Design und Logo</li>
           <li>Kommerzielle Nutzung erlaubt</li>
@@ -394,7 +394,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
         <div class="price">Auf Anfrage</div>
         <ul>
           <li>Nutzt unsere Amazon- und eBay-App, keine eigene Registrierung</li>
-          <li>Wir richten Postfach, Marktplätze und weclapp ein</li>
+          <li>Wir richten Postfach, Marktplätze und Warenwirtschaft ein</li>
           <li>Betrieb, Updates und Sicherung</li>
           <li>Design passend zu Ihrem Shop</li>
           <li>Ansprechpartner in der Schweiz</li>
@@ -430,6 +430,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
       <tbody>
         <tr><td>Microsoft-365-Postfach</td><td><span class="chip live">Im Einsatz</span></td><td>Bei einem ersten Händler, nur Entwürfe. Amazon, DocMorris, Shopify und OTTO kommen über das Postfach.</td></tr>
         <tr><td>weclapp</td><td><span class="chip test">Getestet</span></td><td>Nur lesend; Gutschrift-Entwurf optional. Gegen Testdoubles geprüft.</td></tr>
+        <tr><td>plentymarkets</td><td><span class="chip test">Getestet</span></td><td>Nur lesend: Aufträge, Pakete, Rechnungsnummern, Retouren und Gutschriften. Rechnungs-PDF, Gutschrift-Entwurf und Telefon bisher nur mit weclapp. Gegen Testdoubles geprüft.</td></tr>
         <tr><td>eBay, Kaufland, Mirakl-Marktplätze</td><td><span class="chip test">Getestet</span></td><td>Eigene Schnittstellen gebaut, noch nicht mit Live-Konten.</td></tr>
         <tr><td>Amazon Angebote und Erstattung, DHL, Telefon</td><td><span class="chip test">Getestet</span></td><td>Gegen Testdoubles; Live-Freischaltungen stehen aus.</td></tr>
         <tr><td>Automatisches Senden ohne Freigabe</td><td><span class="chip off">Noch nicht</span></td><td>Nur eng begrenzt für „Wo ist mein Paket?“ und Rechnungen, standardmäßig aus.</td></tr>
@@ -450,7 +451,7 @@ dialog.lb[open]{animation:lbin var(--duration-fast) var(--ease-smooth-out)}
     <div class="faq">
       <details><summary>Darf ich SupportX kommerziell nutzen?</summary><p>Ja. Die AGPLv3 erlaubt Nutzung, Änderung und Betrieb auch im Unternehmen. Wer eine veränderte Fassung für andere über das Netz betreibt, muss deren Quellcode unter derselben Lizenz anbieten. Die Namensnennung in der Oberfläche bleibt stehen.</p></details>
       <details><summary>Wie weit darf ich das Design ändern?</summary><p>Farben, Schriften, Name, Logo und Radius ändern Sie ohne Code über DESIGN.md oder theme.json. Darüber hinaus dürfen Sie den Quellcode beliebig anpassen. Die Zeile „Basiert auf SupportX“ muss sichtbar bleiben; eine Fassung ganz ohne diesen Hinweis ist für die Enterprise-Lizenz geplant.</p></details>
-      <details><summary>Brauche ich weclapp?</summary><p>Heute ja: weclapp ist die einzige Quelle für Bestelldaten. Die Schnittstelle dahinter ist austauschbar, weitere Warenwirtschaften sind möglich.</p></details>
+      <details><summary>Welche Warenwirtschaft brauche ich?</summary><p>weclapp oder plentymarkets, je Arbeitsbereich eine; daraus kommen die Bestelldaten. Rechnung senden, Gutschrift im ERP und Telefon-Hotline gibt es bisher nur mit weclapp. Die Schnittstelle dahinter ist austauschbar, weitere Warenwirtschaften sind möglich.</p></details>
       <details><summary>Welche KI steckt drin, und was kostet sie?</summary><p>Claude von Anthropic, mit Ihrem eigenen Schlüssel; Sie zahlen den Anbieter direkt. Ohne Schlüssel schreibt SupportX Entwürfe aus festen Vorlagen. Kundendaten anderer Fälle gehen nie an das Modell.</p></details>
       <details><summary>Wo liegen die Daten?</summary><p>In Ihrer PostgreSQL-Datenbank auf Ihrem Server. Zugangsdaten zu Postfach und Marktplätzen sind verschlüsselt gespeichert und erreichen nie den Browser.</p></details>
       <details><summary>Brauche ich eigene Apps bei Amazon und eBay?</summary><p>Beim Selbst-Hosten ja: Für Amazon (Selling Partner API) und eBay registrieren Sie eine eigene Entwickler-App und tragen deren Zugangsdaten in SupportX ein. In der gehosteten Version nutzen Sie unsere Apps, eine eigene Registrierung entfällt.</p></details>
