@@ -31,3 +31,5 @@ try:
         print('IndexNow:', r.status, f'({len(urls)} URLs)')
 except urllib.error.HTTPError as e:
     sys.exit(f'IndexNow: HTTP {e.code} {e.read().decode(errors="replace")[:200]}')
+except urllib.error.URLError as e:
+    sys.exit(f'IndexNow: {e.reason}')

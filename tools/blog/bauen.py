@@ -336,7 +336,7 @@ def sitemap(alle):
 
 LLMS_KOPF = """# TradeX International AG
 
-> Agentur für Marken und Händler aus Schindellegi (Schweiz): Marktplatz-Management, E-Commerce-Strategie und Software Engineering. Seit 2017 im E-Commerce. Wir bauen eigene Software mit KI, unter anderem ASEIO (Marktplatz-Software), ReachX (Marketing) und SupportX (Kundenservice).
+> Agentur für Marken und Händler aus Schindellegi (Schweiz): Marktplatz-Management, E-Commerce-Strategie und Software Engineering. Geschäftsführer Lars Orlamünde ist seit 2017 im E-Commerce. Wir bauen eigene Software mit KI, unter anderem ASEIO (Marktplatz-Software), ReachX (Marketing) und SupportX (Kundenservice).
 
 Ansprechpartner: Lars Orlamünde, Geschäftsführer. Sprache der Inhalte: Deutsch (Schweizer Schreibweise).
 

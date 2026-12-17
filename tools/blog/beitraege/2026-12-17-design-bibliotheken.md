@@ -11,7 +11,7 @@ updatedAt: 2026-12-17
 author: Lars Orlamünde
 ---
 
-**Kurz gesagt:** Wir bauen unsere Oberflächen mit wenigen, frei nutzbaren Design-Bibliotheken: Tailwind CSS, shadcn/ui, Lucide-Icons, drei kleinen Helfern und den Schriften Geist und JetBrains Mono. Dazu kommen Design-Skills für unsere KI-Modelle. Neu ausgesucht haben wir am 17. Dezember 2026 EvilCharts für Diagramme, Transitions.dev für Übergänge und beUI für einzelne Bausteine.
+**Kurz gesagt:** Wir bauen unsere Oberflächen mit wenigen, frei nutzbaren Design-Bibliotheken: Tailwind CSS, shadcn/ui, Lucide-Icons, drei kleinen Helfern und den Schriften Geist und JetBrains Mono. Dazu kommen Design-Skills für unsere KI-Modelle. Zum Prüfen ausgesucht haben wir am 17. Dezember 2026 EvilCharts für Diagramme, Transitions.dev für Übergänge und beUI für einzelne Bausteine.
 
 ## Warum wir Design-Bibliotheken nutzen
 

@@ -51,7 +51,8 @@ KI-Suchen (ChatGPT, Perplexity, Claude, Googles KI-Übersicht) zitieren
 Seiten, die eine Frage kurz und belegt beantworten.
 
 - **„Kurz gesagt“ höchstens 60 Wörter**, als direkte Antwort auf die Frage
-  im Titel. Das Skript zeigt einen Hinweis, wenn es länger ist.
+  im Titel, in einer Zeile ohne Umbruch. Das Skript zeigt einen Hinweis,
+  wenn es länger ist.
 - **Quellenfähige Sätze:** Jede Kernaussage steht als eigener, vollständiger
   Satz mit Zahl, Datum oder Name, verständlich auch ohne den Absatz davor
   („Seit 2017 im E-Commerce.“, nicht „Das machen wir schon lange.“).
