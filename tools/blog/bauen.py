@@ -44,6 +44,9 @@ def lies(pfad):
     for k in PFLICHT:
         if not kopf.get(k):
             fehler(f'{pfad}: Feld "{k}" fehlt')
+    kurz = re.search(r'\*\*Kurz gesagt:\*\*(.*)', m.group(2))
+    if kurz and len(kurz.group(1).split()) > 60:
+        print(f'  Hinweis: {os.path.basename(pfad)}: „Kurz gesagt“ hat {len(kurz.group(1).split())} Wörter, Ziel höchstens 60 (GEO).')
     kopf.setdefault('h1', kopf['title'])
     kopf.setdefault('updatedAt', kopf['publishedAt'])
     if kopf.get('entwurf', '').lower() in ('ja', 'true', '1'):
@@ -193,8 +196,10 @@ def kopf(title, desc, url, image, typ, extra_meta, ld):
 '''
 
 
-PUBLISHER = {'@type': 'Organization', 'name': 'TradeX International AG', 'url': SITE + '/',
-             'logo': {'@type': 'ImageObject', 'url': SITE + '/apple-touch-icon.png'}}
+SAME_AS = ['https://www.linkedin.com/company/146747581/', 'https://github.com/TradeX-international-AG']
+PUBLISHER = {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'TradeX International AG', 'url': SITE + '/',
+             'logo': {'@type': 'ImageObject', 'url': SITE + '/apple-touch-icon.png'}, 'sameAs': SAME_AS}
+AUTOR_ID = {'Lars Orlamünde': SITE + '/#lars'}
 
 
 def lesezeit(body_md):
@@ -232,7 +237,9 @@ def beitrag(p, alle):
          'image': image, 'datePublished': p['publishedAt'], 'dateModified': p['updatedAt'],
          'inLanguage': 'de-CH', 'keywords': p['keyword'], 'articleSection': p['category'],
          'wordCount': len(plain(p['body_md']).split()),
-         'author': {'@type': 'Person', 'name': p['author'], 'url': SITE + '/'},
+         'author': dict({'@type': 'Person', 'name': p['author'], 'url': SITE + '/',
+                         'worksFor': {'@id': SITE + '/#organization'}},
+                        **({'@id': AUTOR_ID[p['author']]} if p['author'] in AUTOR_ID else {})),
          'publisher': PUBLISHER, 'mainEntityOfPage': url,
          'isPartOf': {'@type': 'Blog', 'name': 'TradeX Blog', 'url': SITE + '/blog/'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
@@ -327,6 +334,32 @@ def sitemap(alle):
     open(pfad, 'w', encoding='utf-8').write(t)
 
 
+LLMS_KOPF = """# TradeX International AG
+
+> Agentur für Marken und Händler aus Schindellegi (Schweiz): Marktplatz-Management, E-Commerce-Strategie und Software Engineering. Seit 2017 im E-Commerce. Wir bauen eigene Software mit KI, unter anderem ASEIO (Marktplatz-Software), ReachX (Marketing) und SupportX (Kundenservice).
+
+Ansprechpartner: Lars Orlamünde, Geschäftsführer. Sprache der Inhalte: Deutsch (Schweizer Schreibweise).
+
+## Website
+
+- [Startseite](https://tradexag.ch/): Leistungen, Vorgehen, Team, Technologie, FAQ
+- [ASEIO](https://aseio.app/): unsere Marktplatz-Software. Produktdaten an einer Stelle pflegen und auf alle Marktplätze ausspielen
+- [SupportX](https://tradexag.ch/supportx/): selbst gehosteter Support-Posteingang für Marktplatz-Händler, Open Source
+- [Sicherheit für Web-Apps](https://tradexag.ch/wissen/sicherheit/): Wissensdatenbank für kleine Software-Teams, die eine SaaS-App bauen und betreiben
+- [Termin buchen](https://tradexag.ch/termin/): kostenloses Erstgespräch
+- [Impressum](https://tradexag.ch/impressum.html)
+
+## Blog
+
+"""
+
+
+def llms(alle):
+    t = LLMS_KOPF + ''.join(f'- [{p["h1"]}]({SITE}/blog/{p["slug"]}/): {p["description"]}\n' for p in alle)
+    t += f'\n- [Alle Beiträge]({SITE}/blog/) · [RSS-Feed]({SITE}/blog/feed.xml)\n'
+    open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write(t)
+
+
 def main():
     alle = [p for p in (lies(os.path.join(SRC, f)) for f in sorted(os.listdir(SRC)) if f.endswith('.md')) if p]
     slugs = [p['slug'] for p in alle]
@@ -338,7 +371,8 @@ def main():
     uebersicht(alle)
     feed(alle)
     sitemap(alle)
-    print(f'{len(alle)} Beiträge, Übersicht, Feed und Sitemap aktualisiert.')
+    llms(alle)
+    print(f'{len(alle)} Beiträge, Übersicht, Feed, Sitemap und llms.txt aktualisiert.')
 
 
 if __name__ == '__main__':
