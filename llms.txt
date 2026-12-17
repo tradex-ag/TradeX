@@ -1,0 +1,22 @@
+# TradeX International AG
+
+> Agentur für Marken und Händler aus Schindellegi (Schweiz): Marktplatz-Management, E-Commerce-Strategie und Software Engineering. Geschäftsführer Lars Orlamünde ist seit 2017 im E-Commerce. Wir bauen eigene Software mit KI, unter anderem ASEIO (Marktplatz-Software), ReachX (Marketing) und SupportX (Kundenservice).
+
+Ansprechpartner: Lars Orlamünde, Geschäftsführer. Sprache der Inhalte: Deutsch (Schweizer Schreibweise).
+
+## Website
+
+- [Startseite](https://tradexag.ch/): Leistungen, Vorgehen, Team, Technologie, FAQ
+- [ASEIO](https://aseio.app/): unsere Marktplatz-Software. Produktdaten an einer Stelle pflegen und auf alle Marktplätze ausspielen
+- [SupportX](https://tradexag.ch/supportx/): selbst gehosteter Support-Posteingang für Marktplatz-Händler, Open Source
+- [Sicherheit für Web-Apps](https://tradexag.ch/wissen/sicherheit/): Wissensdatenbank für kleine Software-Teams, die eine SaaS-App bauen und betreiben
+- [Termin buchen](https://tradexag.ch/termin/): kostenloses Erstgespräch
+- [Impressum](https://tradexag.ch/impressum.html)
+
+## Blog
+
+- [Welche Design-Bibliotheken wir bei TradeX nutzen](https://tradexag.ch/blog/design-bibliotheken/): Diese Design-Bibliotheken nutzen wir bei TradeX in ASEIO, ReachX, SupportX und auf der Website, und diese drei kommen neu dazu. Mit Lizenz und Zweck.
+- [E-Commerce Trends 2026: Käufer starten auf dem Marktplatz](https://tradexag.ch/blog/e-commerce-trends-2026/): E-Commerce Trends 2026 mit Zahlen: 47 % starten auf Marktplätzen, Deutschland wächst kaum, Retouren über 50 %. Was wir bei TradeX daraus machen.
+- [Schneller programmieren heisst nicht schneller live](https://tradexag.ch/blog/ki-produktivitaet-schneller-code/): KI schreibt Code in Minuten, live geht trotzdem nichts schneller. Wie wir bei TradeX mit KI entwickeln und wo die Zeit wirklich hängen bleibt.
+
+- [Alle Beiträge](https://tradexag.ch/blog/) · [RSS-Feed](https://tradexag.ch/blog/feed.xml)

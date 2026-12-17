@@ -45,6 +45,27 @@ Superlative, Zahlen statt Adjektive, Schweizer Schreibweise (ss statt ß).
   „Weitere Beiträge“.
 - Inhalt ändern: `updatedAt` setzen, dann neu bauen.
 
+## GEO: in KI-Antworten zitiert werden (Lars, 17.12.2026, #720O)
+
+KI-Suchen (ChatGPT, Perplexity, Claude, Googles KI-Übersicht) zitieren
+Seiten, die eine Frage kurz und belegt beantworten.
+
+- **„Kurz gesagt“ höchstens 60 Wörter**, als direkte Antwort auf die Frage
+  im Titel, in einer Zeile ohne Umbruch. Das Skript zeigt einen Hinweis,
+  wenn es länger ist.
+- **Quellenfähige Sätze:** Jede Kernaussage steht als eigener, vollständiger
+  Satz mit Zahl, Datum oder Name, verständlich auch ohne den Absatz davor
+  („Seit 2017 im E-Commerce.“, nicht „Das machen wir schon lange.“).
+- Fakten lieber als Tabelle oder Liste, Quellen verlinken, Datum nennen.
+- Bei Änderungen `updatedAt` setzen. Das Datum zeigen KI-Suchen als Aktualität.
+- Das Skript erzeugt zusätzlich `/llms.txt` (Übersicht für KI) und
+  verknüpft Autor und Firma per `@id` mit den strukturierten Daten der
+  Startseite (`sameAs`: LinkedIn, GitHub).
+- Nach dem Live-Gang (Merge, GitHub Pages hat gebaut):
+  `python3 tools/blog/indexnow.py` meldet Startseite, Blog, alle Beiträge
+  und `llms.txt` per IndexNow an Bing und andere Suchmaschinen. Die
+  Schlüsseldatei `<32 hex>.txt` im Wurzelverzeichnis nicht löschen.
+
 ## Schritte
 
 1. Idee lesen. Links mit dem Browser öffnen (Flipboard/heise lassen sich nicht
@@ -62,3 +83,4 @@ Superlative, Zahlen statt Adjektive, Schweizer Schreibweise (ss statt ß).
 6. Branch, Commit, PR gegen `main` in `tradex-ag/TradeX`, Titel
    `Blog: <h1>`. Lars als Assignee. Nicht mergen.
 7. Lars eine kurze Nachricht: Titel, PR-Link, Keyword, eine Zeile Inhalt.
+8. Nach dem Merge: Live prüfen, dann `python3 tools/blog/indexnow.py`.
