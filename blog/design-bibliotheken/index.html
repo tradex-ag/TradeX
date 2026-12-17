@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design-Bibliotheken: womit wir bei TradeX Oberflächen bauen</title>
+<meta name="description" content="Diese Design-Bibliotheken nutzen wir bei TradeX in ASEIO, ReachX, SupportX und auf der Website, und diese drei kommen neu dazu. Mit Lizenz und Zweck.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://tradexag.ch/blog/design-bibliotheken/">
+<link rel="alternate" type="application/rss+xml" title="TradeX Blog" href="https://tradexag.ch/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TradeX International AG">
+<meta property="og:locale" content="de_CH">
+<meta property="og:url" content="https://tradexag.ch/blog/design-bibliotheken/">
+<meta property="og:title" content="Design-Bibliotheken: womit wir bei TradeX Oberflächen bauen">
+<meta property="og:description" content="Diese Design-Bibliotheken nutzen wir bei TradeX in ASEIO, ReachX, SupportX und auf der Website, und diese drei kommen neu dazu. Mit Lizenz und Zweck.">
+<meta property="og:image" content="https://tradexag.ch/blog/design-bibliotheken/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-17">
+<meta property="article:author" content="Lars Orlamünde">
+<meta property="article:section" content="So arbeiten wir">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Welche Design-Bibliotheken wir bei TradeX nutzen", "name": "Design-Bibliotheken: womit wir bei TradeX Oberflächen bauen", "description": "Diese Design-Bibliotheken nutzen wir bei TradeX in ASEIO, ReachX, SupportX und auf der Website, und diese drei kommen neu dazu. Mit Lizenz und Zweck.", "image": "https://tradexag.ch/blog/design-bibliotheken/og.png", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "de-CH", "keywords": "Design-Bibliotheken", "articleSection": "So arbeiten wir", "wordCount": 1347, "author": {"@type": "Person", "name": "Lars Orlamünde", "url": "https://tradexag.ch/"}, "publisher": {"@type": "Organization", "name": "TradeX International AG", "url": "https://tradexag.ch/", "logo": {"@type": "ImageObject", "url": "https://tradexag.ch/apple-touch-icon.png"}}, "mainEntityOfPage": "https://tradexag.ch/blog/design-bibliotheken/", "isPartOf": {"@type": "Blog", "name": "TradeX Blog", "url": "https://tradexag.ch/blog/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://tradexag.ch/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tradexag.ch/blog/"}, {"@type": "ListItem", "position": 3, "name": "Welche Design-Bibliotheken wir bei TradeX nutzen", "item": "https://tradexag.ch/blog/design-bibliotheken/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist eine Design-Bibliothek?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Sammlung fertiger Bausteine für Oberflächen: Schaltflächen, Tabellen, Diagramme, Übergänge oder Schriften. Man baut damit schneller und einheitlicher, statt jedes Teil selbst zu entwerfen."}}, {"@type": "Question", "name": "Kosten die Bibliotheken etwas?", "acceptedAnswer": {"@type": "Answer", "text": "Alle Bibliotheken in diesem Beitrag lassen sich kostenlos nutzen. Transitions.dev und beUI haben zusätzlich ein Bezahl-Angebot. Das brauchen wir nicht, wir nutzen nur die freien Teile."}}, {"@type": "Question", "name": "Warum so wenige Bibliotheken?", "acceptedAnswer": {"@type": "Answer", "text": "Jede Bibliothek muss gepflegt und aktuell gehalten werden. Wenige Bausteine heissen weniger Abhängigkeiten, weniger Konflikte und eine einheitlichere Oberfläche."}}, {"@type": "Question", "name": "Wann sind die neuen Bibliotheken in ASEIO zu sehen?", "acceptedAnswer": {"@type": "Answer", "text": "Erst nach der Prüfung. Zuerst testen wir sie an einzelnen Stellen. Wenn du wissen willst, wie ASEIO heute aussieht, buch dir ein Erstgespräch."}}]}]}</script>
+<style>@font-face{font-family:'Geist';font-weight:400;font-display:swap;src:url(/assets/fonts/geist-sans-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Geist';font-weight:500;font-display:swap;src:url(/assets/fonts/geist-sans-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Geist';font-weight:700;font-display:swap;src:url(/assets/fonts/geist-sans-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-weight:400;font-display:swap;src:url(/assets/fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+:root{--ink:#111;--muted:#6A6E73;--line:#E8E8E8;--accent:#D52B1E;--gutter:clamp(16px,4vw,48px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Geist","Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+header,main,footer{max-width:820px;margin-inline:auto;padding-inline:var(--gutter)}
+header{display:flex;justify-content:space-between;align-items:center;height:64px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.06em}
+.logo svg{width:22px;height:22px}
+.switch{display:flex;gap:4px}
+.switch button{font:inherit;background:none;border:1px solid var(--line);padding:6px 10px;cursor:pointer;color:var(--muted)}
+.switch button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+main{padding-top:56px;padding-bottom:72px}
+.label{display:flex;align-items:center;gap:10px;color:var(--muted);margin-bottom:20px}
+.sq{display:inline-block;width:8px;height:8px;background:var(--accent)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 40px}
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 8px}
+p,address{margin:0 0 14px;font-style:normal}
+.todo{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding-block:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted)}
+footer nav{display:flex;gap:20px}
+footer a{text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+
+header,footer{max-width:1200px}
+main.kb{max-width:1200px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:64px;align-items:start}
+.kb-nav{position:sticky;top:24px;font-size:14px;line-height:1.4;max-height:calc(100vh - 48px);overflow:auto}
+.kb-nav ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.kb-nav li a{display:block;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--muted)}
+.kb-nav li a:hover,.kb-nav a[aria-current]{color:var(--ink)}
+.kb-nav a[aria-current]{font-weight:500;box-shadow:inset 2px 0 0 var(--accent);padding-left:10px}
+article{max-width:740px;min-width:0}
+article h1{font-size:clamp(32px,5vw,48px)}
+article h3{font-size:17px;margin:28px 0 6px}
+article ul,article ol{padding-left:22px;margin:0 0 16px}article li{margin:4px 0}
+article a{text-decoration:none;border-bottom:1px solid var(--accent)}
+article code{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:.86em;background:#F3F4F5;padding:1px 5px;border-radius:4px}
+article hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+article blockquote{margin:0 0 16px;padding:2px 0 2px 18px;border-left:2px solid var(--accent);color:#303030}
+.code{position:relative;margin:0 0 20px}
+.code pre{margin:0;background:#111;color:#EEEFF0;border-radius:10px;padding:44px 18px 18px;overflow:auto;font-size:13px;line-height:1.55}
+.code pre code{background:none;padding:0;color:inherit;font-size:inherit;white-space:pre}
+.copy{position:absolute;top:10px;right:10px;background:#303030;color:#fff;border:0;border-radius:6px;padding:6px 10px;cursor:pointer;font-size:11px}
+.copy:hover{background:#444}
+ul.checklist{list-style:none;padding:0;border-top:1px solid var(--line)}
+ul.checklist li{margin:0;border-bottom:1px solid var(--line)}
+ul.checklist label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer}
+ul.checklist input{appearance:none;flex:none;width:18px;height:18px;margin:3px 0 0;border:1.5px solid #A4A8AD;border-radius:4px;display:grid;place-content:center;cursor:pointer}
+ul.checklist input:checked{background:#111;border-color:#111}
+ul.checklist input:checked::after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+ul.checklist input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:#A4A8AD}
+.chk-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);margin:-4px 0 10px}
+.chk-bar button{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;padding:0;border-bottom:1px solid var(--line)}
+.tbl{overflow:auto;margin:0 0 20px}table{border-collapse:collapse;font-size:15px;width:100%}th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;border-top:1px solid var(--line);padding-top:24px}
+.pager a{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:0;font-weight:500}
+.pager .mono{color:var(--muted)}.pager .next{text-align:right}
+.kb-foot{margin-top:32px;color:var(--muted);font-size:14px}
+.copy-all{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%;text-align:left;font:inherit;font-weight:500;font-size:18px;background:#111;color:#fff;border:0;border-radius:12px;padding:18px 22px;margin:8px 0 14px;cursor:pointer;box-shadow:inset 4px 0 0 var(--accent)}
+.copy-all:hover{background:#303030}.copy-all .copy-note{color:#A4A8AD;font-weight:400}
+.prompt-fold{margin:0 0 24px;border:1px solid var(--line);border-radius:10px;padding:0 14px}
+.prompt-fold summary{cursor:pointer;padding:12px 0;color:var(--muted)}.prompt-fold[open] summary{color:var(--ink)}
+.prompt-fold .code{margin:0 0 14px}
+.top-copy{margin:-8px 0 32px}.top-copy a{color:var(--muted);border:0}
+.support{margin:48px 0 8px;padding-top:28px;border-top:1px solid var(--line);display:grid;gap:28px}
+.support-intro p{margin:0;font-size:18px}.support-intro strong{display:block;font-size:22px;letter-spacing:-.01em;margin-bottom:4px}
+article a.sbtn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:1px solid var(--line);font-weight:500;color:var(--ink);background:#fff;transition:border-color .2s}
+article a.sbtn:hover{border-color:var(--ink)}
+.cc-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.cc-label{color:var(--muted);font-size:11px;letter-spacing:.06em}
+@property --bb{syntax:'<angle>';inherits:false;initial-value:0deg}
+.contact-card{position:relative;margin:0;border:1px solid var(--line);padding:6px 24px;background:#fff;min-width:0}
+.contact-card div{display:grid;grid-template-columns:150px minmax(0,1fr) auto;column-gap:20px;align-items:center;padding-block:14px;border-bottom:1px solid var(--line)}
+.contact-card div:last-child{border-bottom:0}
+.contact-card dt{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.contact-card dd{margin:0;font-size:17px;overflow-wrap:anywhere}
+article .contact-card a{border-bottom:0}article .contact-card a.cc-termin{font-weight:500;border-bottom:1px solid var(--accent)}article .contact-card a[href^="tel"]{border-bottom:1px solid var(--line)}
+.contact-card .soc{display:inline-flex;align-items:center;gap:6px}.contact-card .ico{flex:none;width:16px;height:16px}
+.cc-copy{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:2px;color:#303030;cursor:pointer;transition:border-color .2s}
+.cc-copy:hover{border-color:var(--ink)}
+.contact-card::after{content:"";position:absolute;inset:-1px;padding:1.5px;border-radius:inherit;pointer-events:none;background:conic-gradient(from var(--bb),transparent 0deg 300deg,rgba(213,43,30,.15) 320deg,var(--accent) 352deg,transparent 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:bb 6s linear infinite}
+.contact-card:hover::after{animation-duration:3s}
+@keyframes bb{to{--bb:360deg}}
+@media (max-width:560px){.contact-card{padding:4px 16px}.contact-card div{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.contact-card dt{grid-column:1 / -1}}
+@media (prefers-reduced-motion:reduce){.contact-card::after{animation:none;background:none}.contact-card{border-color:var(--ink)}}
+@media (max-width:900px){main.kb{grid-template-columns:1fr;gap:32px}.kb-nav{position:static;max-height:none}.kb-nav ol{display:none}.kb-nav.open ol{display:block}.kb-nav .label{cursor:pointer;margin:0;padding:12px 0;border-bottom:1px solid var(--line)}.kb-nav .label::after{content:"Kapitel ▾";margin-left:auto}}
+
+main.single{max-width:820px}
+.lead{font-size:19px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:28px}.crumbs a{text-decoration:none;border:0;color:var(--muted)}.crumbs a:hover{color:var(--ink)}
+.meta{color:var(--muted);margin:-24px 0 32px}
+.posts{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.posts li{border-bottom:1px solid var(--line)}
+.posts a{display:block;padding:24px 0;text-decoration:none;border:0}
+.posts h2{margin:6px 0 8px;font-size:24px;letter-spacing:-.02em}
+.posts p{color:#303030;margin:0}
+.posts a:hover h2{text-decoration:underline;text-decoration-color:var(--accent)}
+.source{color:var(--muted);font-size:15px}
+.navlink{text-decoration:none;color:var(--muted)}.navlink:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/" aria-label="TradeX International AG, Startseite"><svg viewBox="0 0 22 22" aria-hidden="true"><rect width="22" height="22" fill="#111111"/><path d="M6.5 6.5 L15.5 15.5 M15.5 6.5 L6.5 15.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"/></svg><span>TRADEX</span></a><a class="navlink mono" href="/blog/">Blog</a></header>
+<main class="single"><article>
+<nav class="crumbs mono" aria-label="Brotkrumen"><a href="/">Start</a> / <a href="/blog/">Blog</a> / So arbeiten wir</nav>
+<h1>Welche Design-Bibliotheken wir bei TradeX nutzen</h1>
+<p class="meta mono"><time datetime="2026-12-17">17. Dezember 2026</time> · Lars Orlamünde · 7 Min. Lesezeit</p>
+<p class="lead"><strong>Kurz gesagt:</strong> Unsere Oberflächen bauen wir nicht von Null. Wir nutzen wenige, frei verfügbare Design-Bibliotheken und halten die Liste bewusst kurz. Heute sind das Tailwind CSS, shadcn/ui, Lucide-Icons, ein paar kleine Helfer und die Schriften Geist und JetBrains Mono. Dazu kommen Design-Skills, nach denen unsere KI-Modelle Oberflächen bauen. Neu ausgesucht haben wir EvilCharts für Diagramme, Transitions.dev für ruhige Übergänge und beUI für einzelne Bausteine. Hier steht, was wofür ist und wie wir auswählen.</p>
+<h2 id="warum-wir-design-bibliotheken-nutzen">Warum wir Design-Bibliotheken nutzen</h2>
+<p>Unsere Software, allen voran ASEIO, zeigt Händlern viele Daten: Artikel, Preise, Aufträge, Gewinn je Artikel. Die Oberfläche soll ruhig und schnell lesbar sein. Jede Schaltfläche, jede Tabelle und jede Meldung selbst zu erfinden, kostet Zeit und führt zu einem Flickenteppich.</p>
+<p>Design-Bibliotheken lösen das. Sie liefern geprüfte Bausteine, die überall gleich aussehen und sich gleich verhalten. Wir passen sie an unsere eigenen Design-Regeln an: wenige Farben, viel Weissraum, klare Schrift.</p>
+<p>Drei Regeln gelten bei uns für jede Bibliothek:</p>
+<ul><li><strong>Frei nutzbar.</strong> Die Lizenz erlaubt den Einsatz in unserer Software, auch kommerziell.</li><li><strong>Passt zu unserem Code.</strong> ASEIO baut auf Next.js, React und Tailwind CSS. Eine Bibliothek muss sich dort einfügen. Bringt sie weitere Abhängigkeiten mit, muss sich das lohnen.</li><li><strong>Ruhig statt verspielt.</strong> Wer mit Preisen und Margen arbeitet, braucht Klarheit, keine Effekte.</li></ul>
+<h2 id="schon-im-einsatz">Schon im Einsatz</h2>
+<p>Diese Bibliotheken stecken heute fest in unseren Produkten: ASEIO (Marktplatz-Software), ReachX (Marketing), SupportX (Kundenservice) und diese Website. Die Liste stammt aus unserem Code, nicht aus dem Kopf. Aufgenommen ist nur, was im Code auch wirklich verwendet wird.</p>
+<div class="tbl"><table><thead><tr><th>Bibliothek</th><th>Wofür wir sie nutzen</th><th>Wo</th><th>Lizenz</th></tr></thead><tbody><tr><td><a href="https://tailwindcss.com/" target="_blank" rel="noopener">Tailwind CSS</a></td><td>Gestaltung der Seiten</td><td>ASEIO, ReachX</td><td>MIT</td></tr><tr><td><a href="https://ui.shadcn.com/" target="_blank" rel="noopener">shadcn/ui</a></td><td>Grundbausteine wie Schaltfläche, Karte und Eingabefeld</td><td>ReachX</td><td>MIT</td></tr><tr><td><a href="https://lucide.dev/" target="_blank" rel="noopener">Lucide</a></td><td>Icons</td><td>ReachX</td><td>ISC</td></tr><tr><td><a href="https://github.com/pacocoursey/next-themes" target="_blank" rel="noopener">next-themes</a></td><td>Umschalten zwischen hellem und dunklem Modus</td><td>ReachX</td><td>MIT</td></tr><tr><td><a href="https://cva.style/" target="_blank" rel="noopener">class-variance-authority</a></td><td>Varianten von Bausteinen, zum Beispiel Schaltflächen in mehreren Grössen</td><td>ASEIO, ReachX</td><td>Apache 2.0</td></tr><tr><td><a href="https://github.com/lukeed/clsx" target="_blank" rel="noopener">clsx</a></td><td>Klassen je nach Zustand zusammensetzen</td><td>ASEIO, ReachX</td><td>MIT</td></tr><tr><td><a href="https://github.com/dcastil/tailwind-merge" target="_blank" rel="noopener">tailwind-merge</a></td><td>Doppelte Tailwind-Klassen sauber auflösen</td><td>ASEIO, ReachX</td><td>MIT</td></tr><tr><td><a href="https://vercel.com/font" target="_blank" rel="noopener">Geist</a></td><td>Schrift für Text</td><td>alle</td><td>SIL Open Font License</td></tr><tr><td><a href="https://www.jetbrains.com/lp/mono/" target="_blank" rel="noopener">JetBrains Mono</a></td><td>Schrift für Zahlen, Code und kleine Beschriftungen</td><td>ReachX, SupportX, Website</td><td>SIL Open Font License</td></tr><tr><td><a href="https://fontsource.org/" target="_blank" rel="noopener">Fontsource</a></td><td>Liefert Geist und JetBrains Mono als Paket aus</td><td>SupportX</td><td>MIT (Schriften OFL)</td></tr></tbody></table></div>
+<h3>Tailwind CSS und shadcn/ui</h3>
+<p>Tailwind ist die Grundlage. Statt eigener CSS-Dateien beschreiben wir das Aussehen direkt am Baustein. Das hält Abstände, Farben und Grössen überall gleich. In ReachX kommen die Grundbausteine von shadcn/ui. Dort kopiert man den Code eines Bausteins ins eigene Projekt und passt ihn an, statt ein fertiges Paket einzubinden. Die Icons kommen von Lucide.</p>
+<h3>Die kleinen Helfer</h3>
+<p>class-variance-authority, clsx und tailwind-merge arbeiten zusammen. Mit ihnen hat eine Schaltfläche feste Varianten, etwa „primär“ oder „klein“, und Klassen widersprechen sich nicht. Das klingt nach Kleinkram. Es verhindert aber, dass dieselbe Schaltfläche an zwei Stellen leicht anders aussieht.</p>
+<h3>Geist und JetBrains Mono</h3>
+<p>Geist ist unsere Schrift für Text, in allen Produkten. JetBrains Mono setzen wir für Daten und kleine Beschriftungen ein, weil alle Zeichen gleich breit sind. In ASEIO übernimmt das Geist Mono. Besucher laden beide Schriften von unseren eigenen Servern, nicht von einem fremden Dienst.</p>
+<h2 id="design-skills-fuer-unsere-ki">Design-Skills für unsere KI</h2>
+<p>Einen grossen Teil unseres Codes schreiben KI-Modelle. Damit sie Oberflächen in unserem Stil bauen, geben wir ihnen Design-Skills mit. Ein Skill ist eine Anleitung mit Regeln und Beispielen, die das Modell vor der Arbeit liest. tradex-design ist unser eigener Skill für alle Projekte. Die anderen liegen fest im ASEIO-Repository:</p>
+<div class="tbl"><table><thead><tr><th>Skill</th><th>Wofür</th><th>Lizenz</th></tr></thead><tbody><tr><td>tradex-design</td><td>Unsere eigenen Design-Regeln für alle TradeX-Projekte: Farben, Schrift, Abstände, Formen, Bewegung, Komponenten, UX und Sprache</td><td>eigener Skill</td></tr><tr><td><a href="https://github.com/jakubkrehel/make-interfaces-feel-better" target="_blank" rel="noopener">make-interfaces-feel-better</a></td><td>Feinschliff: Radien, Schatten, Textumbruch, Zahlen, Hover und Klick</td><td>MIT</td></tr><tr><td><a href="https://github.com/Jakubantalik/transitions.dev" target="_blank" rel="noopener">transitions-dev und transitions-polish</a></td><td>Übergänge nach festen Regeln für Dauer und Bewegung</td><td>eigene Lizenz, freie Nutzung</td></tr><tr><td><a href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener">taste-skill</a> (design-taste-frontend, redesign-existing-projects)</td><td>Hilft, Seiten zu bauen, die nicht nach Vorlage aussehen</td><td>MIT</td></tr></tbody></table></div>
+<p>Der Skill transitions-dev stammt von Transitions.dev. Diese Bibliothek kennen wir also schon. Neu ist, ihre Übergänge auch gezielt in ASEIO einzubauen.</p>
+<h2 id="neu-dazu">Neu dazu</h2>
+<p>Diese drei Bibliotheken haben wir am 17. Dezember 2026 neu ausgesucht. In ASEIO eingebaut sind sie noch nicht. Zuerst prüfen wir, ob sie zu unserem Code und unseren Design-Regeln passen.</p>
+<div class="tbl"><table><thead><tr><th>Bibliothek</th><th>Wofür</th><th>Lizenz</th></tr></thead><tbody><tr><td><a href="https://evilcharts.com/" target="_blank" rel="noopener">EvilCharts</a></td><td>Diagramme für Auswertungen und Gewinn-Karten</td><td>MIT</td></tr><tr><td><a href="https://transitions.dev/" target="_blank" rel="noopener">Transitions.dev</a></td><td>Ruhige Übergänge bei Fenstern und Meldungen</td><td>eigene Lizenz, freier Teil kostenlos, nicht als eigene Sammlung weitergeben</td></tr><tr><td><a href="https://beui.dev/" target="_blank" rel="noopener">beUI</a></td><td>Einzelne bewegte Bausteine, zum Beispiel Reiter und Menüs</td><td>MIT</td></tr></tbody></table></div>
+<h3>EvilCharts für Auswertungen</h3>
+<p>EvilCharts ist eine Sammlung von Diagrammen, gebaut auf Recharts und shadcn/ui. Recharts wäre für ASEIO eine neue Abhängigkeit. Wir wollen damit Auswertungen und Gewinn-Karten in ASEIO zeigen, zum Beispiel wie sich der Gewinn je Artikel über die Monate entwickelt. Den Quellcode gibt es auf <a href="https://github.com/legions-developer/evilcharts" target="_blank" rel="noopener">GitHub</a>.</p>
+<h3>Transitions.dev für ruhige Übergänge</h3>
+<p>Transitions.dev liefert fertige Übergänge, vor allem als CSS, etwa wenn ein Fenster aufgeht oder eine Meldung erscheint. Die Übergänge berücksichtigen, wenn jemand im Betriebssystem weniger Bewegung eingestellt hat. Die freien Übergänge dürfen in eigenen Produkten genutzt werden, auch kommerziell. Für einen Teil gibt es ein Bezahl-Angebot. Wir nutzen nur den freien Teil. Den Quellcode gibt es auf <a href="https://github.com/Jakubantalik/transitions.dev" target="_blank" rel="noopener">GitHub</a>.</p>
+<h3>beUI für einzelne Bausteine</h3>
+<p>beUI ist eine Sammlung bewegter Bausteine für React, gebaut mit Tailwind CSS und Framer Motion. Framer Motion wäre für ASEIO neu. Wir nehmen daraus nur einzelne Teile, keine ganze Oberfläche. Auch hier gibt es ein Bezahl-Angebot mit fertigen Vorlagen. Wir nutzen nur die freien Bausteine. Den Quellcode gibt es auf <a href="https://github.com/starc007/ui-components" target="_blank" rel="noopener">GitHub</a>.</p>
+<h2 id="was-wir-nicht-genommen-haben">Was wir nicht genommen haben</h2>
+<p>Wir haben uns noch weitere Bibliotheken angesehen. Einige setzen stark auf Glas-Effekte und Animationen. Das ist gut gemacht, passt aber nicht zu einer Software, in der man Zahlen lesen will. Andere sind nur im Abo voll nutzbar. Beides hat mit der Qualität nichts zu tun, nur mit unserem Einsatzzweck.</p>
+<h2 id="so-bauen-wir-eine-neue-bibliothek-ein">So bauen wir eine neue Bibliothek ein</h2>
+<p>Eine Bibliothek kommt bei uns nicht einfach ins Projekt. Der Weg ist immer gleich, so wie wir auch sonst arbeiten (mehr dazu in <a href="/blog/ki-produktivitaet-schneller-code/">Schneller programmieren heisst nicht schneller live</a>):</p>
+<ol><li><strong>Erst prüfen, was schon da ist.</strong> Gibt es im Code schon etwas, das die Aufgabe löst, nutzen wir das.</li><li><strong>Lizenz lesen.</strong> Nicht die Zusammenfassung einer Liste, sondern die Lizenzdatei im Original.</li><li><strong>Kleiner Versuch an einer Stelle.</strong> Ein Diagramm, ein Übergang, ein Baustein. Dann sehen wir, ob es zu unseren Design-Regeln passt und ob sich die zusätzlichen Abhängigkeiten lohnen.</li><li><strong>Prüfung durch ein zweites Modell und Freigabe durch einen Menschen.</strong> Wie bei jeder anderen Änderung.</li></ol>
+<p>Jede neue Bibliothek bringt Code von aussen in die Software. Wie wir mit solchen Abhängigkeiten sicher umgehen, steht in unserer Wissensdatenbank <a href="/wissen/sicherheit/">Sicherheit für Web-Apps</a>, im Kapitel <a href="/wissen/sicherheit/08-abhaengigkeiten-und-schwachstellen/">Abhängigkeiten und Schwachstellen</a>.</p>
+<h2 id="was-das-fuer-online-haendler-heisst">Was das für Online-Händler heisst</h2>
+<p>Auch ohne eigene Software gilt dasselbe Muster. Wer Werkzeuge für Shop, Marktplatz oder Auswertung auswählt, fährt mit wenigen, gut passenden Bausteinen besser als mit vielen. Prüfe vor dem Einsatz die Lizenz und ob das Werkzeug zu dem passt, was schon läuft. Eine ruhige, einheitliche Oberfläche spart jeden Tag Zeit beim Lesen.</p>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
+<h3>Was ist eine Design-Bibliothek?</h3>
+<p>Eine Sammlung fertiger Bausteine für Oberflächen: Schaltflächen, Tabellen, Diagramme, Übergänge oder Schriften. Man baut damit schneller und einheitlicher, statt jedes Teil selbst zu entwerfen.</p>
+<h3>Kosten die Bibliotheken etwas?</h3>
+<p>Alle Bibliotheken in diesem Beitrag lassen sich kostenlos nutzen. Transitions.dev und beUI haben zusätzlich ein Bezahl-Angebot. Das brauchen wir nicht, wir nutzen nur die freien Teile.</p>
+<h3>Warum so wenige Bibliotheken?</h3>
+<p>Jede Bibliothek muss gepflegt und aktuell gehalten werden. Wenige Bausteine heissen weniger Abhängigkeiten, weniger Konflikte und eine einheitlichere Oberfläche.</p>
+<h3>Wann sind die neuen Bibliotheken in ASEIO zu sehen?</h3>
+<p>Erst nach der Prüfung. Zuerst testen wir sie an einzelnen Stellen. Wenn du wissen willst, wie ASEIO heute aussieht, <a href="/termin/">buch dir ein Erstgespräch</a>.</p>
+
+<h2>Weitere Beiträge</h2><ul><li><a href="/blog/e-commerce-trends-2026/">E-Commerce Trends 2026: Käufer starten auf dem Marktplatz</a></li><li><a href="/blog/ki-produktivitaet-schneller-code/">Schneller programmieren heisst nicht schneller live</a></li></ul>
+<aside class="support"><div class="support-intro"><p><strong>Unterstützung für dein Projekt?</strong> Wenn du beim Umsetzen Hilfe brauchst, buch dir gerne ein kostenloses Erstgespräch.</p></div><div class="cc-side"><span class="mono cc-label">Direkt</span><dl class="contact-card"><div><dt>Termin</dt><dd><a class="cc-termin" href="/termin/">Erstgespräch buchen <span aria-hidden="true">→</span></a></dd><span></span></div><div><dt>GitHub</dt><dd><a class="soc" href="https://github.com/TradeX-international-AG" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>github.com/TradeX-international-AG</a></dd><span></span></div><div><dt>LinkedIn</dt><dd><a class="soc" href="https://www.linkedin.com/company/146747581/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 1.15C0 .52.52 0 1.18 0h13.64C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.18 1.15H1.18C.52 16 0 15.48 0 14.85V1.15zm4.94 12.24V6.17H2.542v7.22h2.4zm-1.2-8.21c.84 0 1.36-.55 1.36-1.25-.01-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.02zm4.91 8.21V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.24-.88.87 0 1.22.66 1.22 1.64v3.86h2.4V9.25c0-2.22-1.18-3.25-2.77-3.25-1.28 0-1.84.7-2.16 1.2v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></svg>TradeX International AG</a></dd><span></span></div></dl></div></aside>
+<hr>
+<p>Veröffentlicht am 17. Dezember 2026 · Lars Orlamünde, TradeX International AG</p><p class="kb-foot"><a href="/blog/">Alle Beiträge im TradeX Blog</a></p></article></main>
+<footer class="mono">
+  <span>© 2026 TradeX International AG</span>
+  <nav><a href="/">Start</a><a href="/impressum.html"><span data-l="de">Impressum</span><span data-l="en" hidden>Legal notice</span></a><a href="/datenschutz.html"><span data-l="de">Datenschutz</span><span data-l="en" hidden>Privacy</span></a></nav>
+</footer>
+<script>
+(function(){
+  function set(l){
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-l]').forEach(function(el){ el.hidden = el.getAttribute('data-l') !== l; });
+    document.querySelectorAll('[data-set]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-set') === l); });
+    try { localStorage.setItem('tradex-lang', l); } catch(e){}
+  }
+  document.querySelectorAll('[data-set]').forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-set')); }); });
+  var s = null; try { s = localStorage.getItem('tradex-lang'); } catch(e){}
+  set(s === 'en' ? 'en' : 'de');
+})();
+</script>
+<script>
+(function(){
+  var key='tradex-kb:'+location.pathname;
+  var st={}; try{st=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+  var boxes=document.querySelectorAll('ul.checklist input');
+  function save(){try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}}
+  function count(){var d=0;boxes.forEach(function(b){if(b.checked)d++});document.querySelectorAll('.chk-count').forEach(function(c){c.textContent=d+' von '+boxes.length+' erledigt'})}
+  boxes.forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener('change',function(){if(b.checked)st[b.dataset.k]=1;else delete st[b.dataset.k];save();count()})});
+  document.querySelectorAll('ul.checklist').forEach(function(ul){var bar=document.createElement('div');bar.className='chk-bar mono';bar.innerHTML='<span class="chk-count"></span><button type="button">Zurücksetzen</button>';ul.parentNode.insertBefore(bar,ul);bar.querySelector('button').addEventListener('click',function(){st={};save();boxes.forEach(function(b){b.checked=false});count()})});
+  count();
+  document.querySelectorAll('.copy').forEach(function(btn){btn.addEventListener('click',function(){
+    var t=btn.parentNode.querySelector('code').textContent;
+    function ok(){btn.textContent='Kopiert';setTimeout(function(){btn.textContent='Kopieren'},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fallback()})}else fallback();
+    function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){}ta.remove()}
+  })});
+  document.querySelectorAll('.copy-all').forEach(function(btn){btn.addEventListener('click',function(){
+    var t=document.querySelector(btn.dataset.copy+' code').textContent, lab=btn.querySelector('span');
+    function ok(){lab.textContent='Kopiert. Jetzt in dein Projekt einfügen';setTimeout(function(){lab.textContent='Gesamt-Prompt kopieren'},2200)}
+    function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){}ta.remove()}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fallback)}else fallback();
+  })});
+  document.querySelectorAll('.cc-copy').forEach(function(btn){btn.addEventListener('click',function(){
+    var t=btn.dataset.mail;function ok(){btn.textContent='Kopiert';setTimeout(function(){btn.textContent='Kopieren'},1600)}
+    function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){}ta.remove()}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
+  })});
+  var n=document.querySelector('.kb-nav');if(n){n.querySelector('.label').addEventListener('click',function(){n.classList.toggle('open')})}
+})();
+</script>
+</body>
+</html>
