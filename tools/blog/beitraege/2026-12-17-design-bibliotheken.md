@@ -2,7 +2,7 @@
 slug: design-bibliotheken
 title: Design-Bibliotheken: womit wir bei TradeX Oberflächen bauen
 h1: Welche Design-Bibliotheken wir bei TradeX nutzen
-description: Diese Design-Bibliotheken nutzen wir bei TradeX für ASEIO und unsere Website, und diese drei kommen neu dazu. Mit Links, Lizenz und Zweck je Baustein.
+description: Diese Design-Bibliotheken nutzen wir bei TradeX in ASEIO, ReachX, SupportX und auf der Website, und diese drei kommen neu dazu. Mit Lizenz und Zweck.
 excerpt: Tailwind CSS, Geist und ein paar kleine Helfer tragen heute unsere Oberflächen. Neu dazu kommen EvilCharts, Transitions.dev und beUI. Was wofür ist und wie wir auswählen.
 keyword: Design-Bibliotheken
 category: So arbeiten wir
@@ -11,11 +11,11 @@ updatedAt: 2026-12-17
 author: Lars Orlamünde
 ---
 
-**Kurz gesagt:** Unsere Oberflächen bauen wir nicht von Null. Wir nutzen wenige, frei verfügbare Design-Bibliotheken und halten die Liste bewusst kurz. Heute sind das Tailwind CSS, drei kleine Helfer für Klassen und die Schriften Geist und JetBrains Mono. Neu ausgesucht haben wir EvilCharts für Diagramme, Transitions.dev für ruhige Übergänge und beUI für einzelne Bausteine. Hier steht, was wofür ist und wie wir auswählen.
+**Kurz gesagt:** Unsere Oberflächen bauen wir nicht von Null. Wir nutzen wenige, frei verfügbare Design-Bibliotheken und halten die Liste bewusst kurz. Heute sind das Tailwind CSS, shadcn/ui, Lucide-Icons, ein paar kleine Helfer und die Schriften Geist und JetBrains Mono. Dazu kommen Design-Skills, nach denen unsere KI-Modelle Oberflächen bauen. Neu ausgesucht haben wir EvilCharts für Diagramme, Transitions.dev für ruhige Übergänge und beUI für einzelne Bausteine. Hier steht, was wofür ist und wie wir auswählen.
 
 ## Warum wir Design-Bibliotheken nutzen
 
-Unsere Software ASEIO zeigt Händlern viele Daten: Artikel, Preise, Aufträge, Gewinn je Artikel. Die Oberfläche soll ruhig und schnell lesbar sein. Jede Schaltfläche, jede Tabelle und jede Meldung selbst zu erfinden, kostet Zeit und führt zu einem Flickenteppich.
+Unsere Software, allen voran ASEIO, zeigt Händlern viele Daten: Artikel, Preise, Aufträge, Gewinn je Artikel. Die Oberfläche soll ruhig und schnell lesbar sein. Jede Schaltfläche, jede Tabelle und jede Meldung selbst zu erfinden, kostet Zeit und führt zu einem Flickenteppich.
 
 Design-Bibliotheken lösen das. Sie liefern geprüfte Bausteine, die überall gleich aussehen und sich gleich verhalten. Wir passen sie an unsere eigenen Design-Regeln an: wenige Farben, viel Weissraum, klare Schrift.
 
@@ -27,32 +27,49 @@ Drei Regeln gelten bei uns für jede Bibliothek:
 
 ## Schon im Einsatz
 
-Diese Bibliotheken stecken heute in ASEIO oder auf dieser Website. Die Liste stammt aus unserem Code, nicht aus dem Kopf.
+Diese Bibliotheken stecken heute fest in unseren Produkten: ASEIO (Marktplatz-Software), ReachX (Marketing), SupportX (Kundenservice) und diese Website. Die Liste stammt aus unserem Code, nicht aus dem Kopf. Aufgenommen ist nur, was im Code auch wirklich verwendet wird.
 
-| Bibliothek | Wofür wir sie nutzen | Lizenz |
-|---|---|---|
-| [Tailwind CSS](https://tailwindcss.com/) | Gestaltung der Seiten in ASEIO | MIT |
-| [class-variance-authority](https://cva.style/) | Varianten von Bausteinen, zum Beispiel Schaltflächen in mehreren Grössen | Apache 2.0 |
-| [clsx](https://github.com/lukeed/clsx) | Klassen je nach Zustand zusammensetzen | MIT |
-| [tailwind-merge](https://github.com/dcastil/tailwind-merge) | Doppelte Tailwind-Klassen sauber auflösen | MIT |
-| [Geist](https://vercel.com/font) | Schrift in ASEIO und auf tradexag.ch | SIL Open Font License |
-| [JetBrains Mono](https://www.jetbrains.com/lp/mono/) | Schrift für Zahlen, Code und kleine Beschriftungen auf tradexag.ch | SIL Open Font License |
+| Bibliothek | Wofür wir sie nutzen | Wo | Lizenz |
+|---|---|---|---|
+| [Tailwind CSS](https://tailwindcss.com/) | Gestaltung der Seiten | ASEIO, ReachX | MIT |
+| [shadcn/ui](https://ui.shadcn.com/) | Grundbausteine wie Schaltfläche, Karte und Eingabefeld | ReachX | MIT |
+| [Lucide](https://lucide.dev/) | Icons | ReachX | ISC |
+| [next-themes](https://github.com/pacocoursey/next-themes) | Umschalten zwischen hellem und dunklem Modus | ReachX | MIT |
+| [class-variance-authority](https://cva.style/) | Varianten von Bausteinen, zum Beispiel Schaltflächen in mehreren Grössen | ASEIO, ReachX | Apache 2.0 |
+| [clsx](https://github.com/lukeed/clsx) | Klassen je nach Zustand zusammensetzen | ASEIO, ReachX | MIT |
+| [tailwind-merge](https://github.com/dcastil/tailwind-merge) | Doppelte Tailwind-Klassen sauber auflösen | ASEIO, ReachX | MIT |
+| [Geist](https://vercel.com/font) | Schrift für Text | alle | SIL Open Font License |
+| [JetBrains Mono](https://www.jetbrains.com/lp/mono/) | Schrift für Zahlen, Code und kleine Beschriftungen | ReachX, SupportX, Website | SIL Open Font License |
+| [Fontsource](https://fontsource.org/) | Liefert Geist und JetBrains Mono als Paket aus | SupportX | MIT (Schriften OFL) |
 
-### Tailwind CSS
+### Tailwind CSS und shadcn/ui
 
-Tailwind ist die Grundlage. Statt eigener CSS-Dateien beschreiben wir das Aussehen direkt am Baustein. Das hält Abstände, Farben und Grössen überall gleich.
+Tailwind ist die Grundlage. Statt eigener CSS-Dateien beschreiben wir das Aussehen direkt am Baustein. Das hält Abstände, Farben und Grössen überall gleich. In ReachX kommen die Grundbausteine von shadcn/ui. Dort kopiert man den Code eines Bausteins ins eigene Projekt und passt ihn an, statt ein fertiges Paket einzubinden. Die Icons kommen von Lucide.
 
-### Die drei kleinen Helfer
+### Die kleinen Helfer
 
 class-variance-authority, clsx und tailwind-merge arbeiten zusammen. Mit ihnen hat eine Schaltfläche feste Varianten, etwa „primär“ oder „klein“, und Klassen widersprechen sich nicht. Das klingt nach Kleinkram. Es verhindert aber, dass dieselbe Schaltfläche an zwei Stellen leicht anders aussieht.
 
 ### Geist und JetBrains Mono
 
-Geist ist unsere Schrift für Text. JetBrains Mono setzen wir auf der Website für Daten und kleine Beschriftungen ein, weil alle Zeichen gleich breit sind. Besucher laden beide Schriften von unseren eigenen Servern, nicht von einem fremden Dienst.
+Geist ist unsere Schrift für Text, in allen Produkten. JetBrains Mono setzen wir für Daten und kleine Beschriftungen ein, weil alle Zeichen gleich breit sind. In ASEIO übernimmt das Geist Mono. Besucher laden beide Schriften von unseren eigenen Servern, nicht von einem fremden Dienst.
+
+## Design-Skills für unsere KI
+
+Einen grossen Teil unseres Codes schreiben KI-Modelle. Damit sie Oberflächen in unserem Stil bauen, geben wir ihnen Design-Skills mit. Ein Skill ist eine Anleitung mit Regeln und Beispielen, die das Modell vor der Arbeit liest. tradex-design ist unser eigener Skill für alle Projekte. Die anderen liegen fest im ASEIO-Repository:
+
+| Skill | Wofür | Lizenz |
+|---|---|---|
+| tradex-design | Unsere eigenen Design-Regeln für alle TradeX-Projekte: Farben, Schrift, Abstände, Formen, Bewegung, Komponenten, UX und Sprache | eigener Skill |
+| [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | Feinschliff: Radien, Schatten, Textumbruch, Zahlen, Hover und Klick | MIT |
+| [transitions-dev und transitions-polish](https://github.com/Jakubantalik/transitions.dev) | Übergänge nach festen Regeln für Dauer und Bewegung | eigene Lizenz, freie Nutzung |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) (design-taste-frontend, redesign-existing-projects) | Hilft, Seiten zu bauen, die nicht nach Vorlage aussehen | MIT |
+
+Der Skill transitions-dev stammt von Transitions.dev. Diese Bibliothek kennen wir also schon. Neu ist, ihre Übergänge auch gezielt in ASEIO einzubauen.
 
 ## Neu dazu
 
-Diese drei Bibliotheken haben wir am 17. Dezember 2026 neu ausgesucht. Eingebaut sind sie noch nicht. Zuerst prüfen wir, ob sie zu unserem Code und unseren Design-Regeln passen.
+Diese drei Bibliotheken haben wir am 17. Dezember 2026 neu ausgesucht. In ASEIO eingebaut sind sie noch nicht. Zuerst prüfen wir, ob sie zu unserem Code und unseren Design-Regeln passen.
 
 | Bibliothek | Wofür | Lizenz |
 |---|---|---|
